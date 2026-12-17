@@ -1,0 +1,14 @@
+[
+  {
+    "event": "vehicle_type_submit",
+    "funnel_step": 2,
+    "funnel_step_name": "vehicle_type",
+    "page_path": "/"
+  },
+  {
+    "event": "lead_submit",
+    "funnel_step": null,
+    "funnel_step_name": "lead",
+    "page_path": "/"
+  }
+]
